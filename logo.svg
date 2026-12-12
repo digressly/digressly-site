@@ -1,17 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 4 88 88">
   <title>Digressly</title>
-  <style>
-    .line { stroke: #2f6f4f; }
-    .dot { fill: #2f6f4f; stroke: #2f6f4f; }
-    @media (prefers-color-scheme: dark) {
-      .line { stroke: #7cc49a; }
-      .dot { fill: #7cc49a; stroke: #7cc49a; }
-    }
-  </style>
-  <path class="line" d="M8 28V4" />
-  <path class="line" d="M8 18c0-5 4-7 8-7h3" />
-  <path class="line" d="M8 24c0-3 3-4 6-4h10" />
-  <circle class="dot" cx="22" cy="11" r="3" />
-  <circle class="dot" cx="27" cy="20" r="2.4" />
-  <circle class="dot" cx="8" cy="4" r="2.4" />
+  <!-- The D: a conversation's whole tree held in one letter. Inside, the main
+       thread (top to bottom) and a branch off it. Same mark as the app icon,
+       with the colors swapped. -->
+  <defs>
+    <linearGradient id="d" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6670f2" />
+      <stop offset="1" stop-color="#3f47c2" />
+    </linearGradient>
+  </defs>
+  <path d="M14 10H44A38 38 0 0 1 44 86H14Z" fill="url(#d)" stroke="url(#d)" stroke-width="8" stroke-linejoin="round" />
+  <g fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round">
+    <path d="M32 26V70" />
+    <path d="M32 39Q32 52 56 52" />
+  </g>
+  <g fill="#fff">
+    <circle cx="32" cy="26" r="7.5" />
+    <circle cx="32" cy="70" r="7.5" />
+    <circle cx="57" cy="52" r="8" />
+  </g>
 </svg>

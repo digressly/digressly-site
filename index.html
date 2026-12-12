@@ -3,59 +3,311 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Digressly: digress freely, never lose the thread</title>
-    <meta name="description" content="Digressly is a browser extension for learning with ChatGPT: every branch of a conversation in one tree you can read like a book, with notes in the margins." />
+    <title>Digressly · Learn with ChatGPT without losing the thread</title>
+    <meta name="description" content="Digressly turns your ChatGPT conversations into one tree you can explore, annotate and read like a book. Private beta, by invitation." />
+    <link rel="canonical" href="https://digressly.com/" />
+    <meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0c0d11" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="logo.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="preload" href="fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="style.css" />
+
+    <!-- Link previews (LinkedIn, Slack, iMessage…) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Digressly" />
+    <meta property="og:url" content="https://digressly.com/" />
+    <meta property="og:title" content="Digressly · Digress freely. Never lose the thread." />
+    <meta property="og:description" content="Your ChatGPT conversations as one tree you can explore, annotate and read like a book. Private beta, by invitation." />
+    <meta property="og:image" content="https://digressly.com/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Digressly: digress freely, never lose the thread." />
+    <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>
+    <header class="nav">
+      <div class="wrap">
+        <a class="lockup" href="./" aria-label="Digressly, home"><img src="logo.svg" alt="" width="30" height="30" />Digressly</a>
+        <nav>
+          <a href="#how">How it works</a>
+          <a href="#features">Features</a>
+          <a href="privacy/">Privacy</a>
+          <a class="btn btn-primary btn-sm" href="#waitlist">Join the waitlist</a>
+        </nav>
+      </div>
+    </header>
+
     <main>
-      <header class="brand">
-        <img src="logo.svg" alt="" width="32" height="32" />
-        <a href="/">Digressly</a>
-      </header>
+      <!-- Hero -->
+      <section class="hero">
+        <div class="aurora" aria-hidden="true"></div>
+        <div class="wrap">
+          <div>
+            <span class="eyebrow"><span class="pulse"></span>Private beta · by invitation</span>
+            <h1 class="display">Digress freely.<br /><em>Never lose the thread.</em></h1>
+            <p class="lead">
+              Digressly turns your ChatGPT conversations into one tree. Chase every tangent, keep notes in
+              the margins, and read the whole session back like a book.
+            </p>
+            <form class="waitlist" novalidate>
+              <label class="sr-only" for="hero-email">Email address</label>
+              <input id="hero-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+              <input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+              <button class="btn btn-primary" type="submit">Join the waitlist
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
+              </button>
+              <p class="msg" aria-live="polite">We'll email you an invite as soon as a spot opens. Nothing else.</p>
+            </form>
+            <p class="fine">A Chrome extension for chatgpt.com. Works with your own ChatGPT account. <a href="#how">See how it works</a></p>
+          </div>
 
-      <h1>Digress freely.<br />Never lose the thread.</h1>
-      <p class="lead">
-        Digressly is a browser extension for people who learn with ChatGPT. Every question you branch
-        off becomes part of one tree, so you can follow every tangent and still find your way back.
-      </p>
-      <span class="status">In private testing · coming to the Chrome Web Store</span>
+          <!-- A learning session that branches off and comes back. -->
+          <div class="stage" role="img" aria-label="A conversation drawn as a tree: a main line of questions, one tangent with a bookmark and a margin note, and a path back to the main line.">
+            <svg class="lines" viewBox="0 0 460 470" aria-hidden="true">
+              <defs>
+                <mask id="back-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="460" height="470">
+                  <path class="draw" d="M150 318C150 360 126 384 84 384H24" pathLength="1" fill="none" stroke="#fff" stroke-width="10" style="--d: 3.3s; --t: 0.9s" />
+                </mask>
+              </defs>
+              <path class="thread draw" d="M24 44V124" pathLength="1" style="--d: 0.35s; --t: 0.45s" />
+              <path class="branch draw" d="M24 124C24 172 56 196 104 196H150" pathLength="1" style="--d: 1.15s; --t: 0.6s" />
+              <path class="branch draw" d="M150 196V318" pathLength="1" style="--d: 2.45s; --t: 0.5s" />
+              <path class="back" d="M150 318C150 360 126 384 84 384H24" mask="url(#back-mask)" />
+              <path class="thread draw" d="M24 124V438" pathLength="1" style="--d: 3.9s; --t: 0.8s" />
+              <circle class="dot pop" cx="24" cy="44" r="6.5" style="--d: 0.1s" />
+              <circle class="dot pop" cx="24" cy="124" r="6.5" style="--d: 0.7s" />
+              <circle class="dot open pop" cx="150" cy="196" r="6.5" style="--d: 1.65s" />
+              <circle class="dot open pop" cx="150" cy="318" r="6.5" style="--d: 2.9s" />
+              <circle class="dot pop" cx="24" cy="384" r="4.5" style="--d: 4.1s" />
+              <circle class="dot here pop" cx="24" cy="438" r="7.5" style="--d: 4.6s" />
+              <circle class="traveler" r="4" fill="#e0457b" opacity="0">
+                <set attributeName="opacity" to="1" begin="4.4s" fill="freeze" />
+                <animateMotion dur="2.4s" begin="4.4s" repeatCount="indefinite" path="M150 318C150 360 126 384 84 384H24" />
+              </circle>
+            </svg>
+            <div class="pill pop" style="--x: 40; --y: 44; --d: 0.2s">What is an eigenvalue? <span class="ok"></span></div>
+            <div class="pill pop" style="--x: 40; --y: 124; --d: 0.8s">Show me a 2×2 example <span class="ok"></span></div>
+            <span class="tag pop" style="--x: 46; --y: 210; --d: 1.5s">digress…</span>
+            <div class="pill digress pop" style="--x: 166; --y: 196; --d: 1.75s"><span class="flag"></span>Why must det(A − λI) be zero?</div>
+            <div class="note pop" style="--x: 178; --y: 226; --d: 2.15s"><mark>“squashes some direction to zero”</mark> That direction is the eigenvector.</div>
+            <div class="pill digress pop" style="--x: 166; --y: 318; --d: 3s">Show me this with numbers</div>
+            <span class="tag pop" style="--x: 172; --y: 350; --d: 3.6s">…and back to the thread</span>
+            <div class="pill pop" style="--x: 40; --y: 438; --d: 4.7s">And for a 3×3 matrix? <span class="badge">here</span></div>
+          </div>
+        </div>
+      </section>
 
-      <ul class="features">
-        <li>
-          <strong>The whole session as one tree</strong>
-          Every branch of a conversation, including the chats made with "Branch in new chat", in one
-          map. Jump to any step and continue from there.
-        </li>
-        <li>
-          <strong>Ask in a branch, from any step or any sentence</strong>
-          Select words in an answer and ask about them in a new branch; the quote labels the branch,
-          and the main line stays clean.
-        </li>
-        <li>
-          <strong>Read it like a book</strong>
-          Contents, reading progress per answer, and named bookmarks, so a long learning session reads
-          like a textbook instead of an endless scroll.
-        </li>
-        <li>
-          <strong>Notes in the margins</strong>
-          Highlight, underline and annotate answers, with Markdown and LaTeX, and mark what you have
-          understood and what to review.
-        </li>
-        <li>
-          <strong>Your data stays yours</strong>
-          Everything is stored in your browser. Optional sync keeps your notes the same on all your
-          computers through your own Google Drive. Digressly has no servers.
-        </li>
-      </ul>
+      <!-- The product: a demo recorded by scripts/record-demo.mjs -->
+      <section class="showcase" aria-label="Digressly, the app">
+        <div class="wrap">
+          <div class="frame reveal">
+            <div class="window">
+              <div class="bar"><i></i><i></i><i></i><span>Digressly</span></div>
+              <video class="demo" autoplay muted loop playsinline preload="metadata" poster="img/demo-poster.webp" width="1920" height="1200" aria-label="Digressly in use: a sentence is selected and asked about in a branch, the answer streams in, a margin note is added, and the tree is shown as an outline, a map and contents.">
+                <source src="img/demo.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <p class="caption">Recorded in Digressly, with a demo conversation.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why -->
+      <section class="statement">
+        <div class="wrap reveal">
+          <p class="big">Learning isn't linear. <em>Your chats shouldn't be either.</em></p>
+          <p class="sub">
+            One good question leads to three more. In a single chat, every tangent buries the one before
+            it: scroll up and you lose your place, start a new chat and you lose the context. So you stop
+            asking. Digressly lets curiosity branch, and keeps every branch where you can find it.
+          </p>
+        </div>
+      </section>
+
+      <!-- How it works -->
+      <section class="section" id="how">
+        <div class="wrap">
+          <div class="center reveal">
+            <p class="kicker">How it works</p>
+            <h2>The ChatGPT you know, <em>with a map</em></h2>
+            <p class="sub">No new chatbot to learn and nothing to migrate. Digressly works beside chatgpt.com, with your own account and your own chats.</p>
+          </div>
+          <div class="steps">
+            <div class="step reveal">
+              <h3>Ask as usual</h3>
+              <p>Chat on chatgpt.com. The answers are ChatGPT's own; Digressly draws the conversation as a tree as it grows, in Chrome's side panel or a full page.</p>
+            </div>
+            <div class="step reveal">
+              <h3>Branch anywhere</h3>
+              <p>Ask a follow-up from any answer, or select a sentence and ask about just that. The quote labels the branch, and the main line stays clean.</p>
+            </div>
+            <div class="step reveal">
+              <h3>Read it back</h3>
+              <p>See the whole session at once, pick up exactly where you stopped, and read it like a book, with your notes in the margins.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section class="section" id="features" style="padding-top: 24px">
+        <div class="wrap">
+          <div class="feature">
+            <div class="text reveal">
+              <p class="kicker">Branch</p>
+              <h3>Every tangent gets <em>its own branch</em></h3>
+              <p>Follow the "wait, why?" without losing the main line. The whole session, even the chats you started with "Branch in new chat", lives in one tree.</p>
+              <ul>
+                <li>Branch from any step, or from words you select in an answer</li>
+                <li>Every quote links back to the words it came from</li>
+                <li>Jump to any step and continue from there</li>
+              </ul>
+            </div>
+            <div class="window reveal">
+              <div class="bar"><i></i><i></i><i></i><span>Outline</span></div>
+              <img src="img/branch.webp" width="640" height="508" alt="The outline of a conversation: main questions and quoted branches, beside the answer being read." loading="lazy" />
+            </div>
+          </div>
+
+          <div class="feature flip">
+            <div class="text reveal">
+              <p class="kicker">Annotate</p>
+              <h3>Notes <em>in the margins</em></h3>
+              <p>Highlight what matters, underline what to come back to, and write notes beside the answers, with Markdown and LaTeX. All of them gather in one list, in reading order.</p>
+              <ul>
+                <li>Highlights, underlines and margin notes</li>
+                <li>Mark what you understood and what to review</li>
+                <li>Export a branch or the whole tree as Markdown</li>
+              </ul>
+            </div>
+            <div class="window reveal">
+              <div class="bar"><i></i><i></i><i></i><span>Notes</span></div>
+              <img src="img/notes.webp" width="640" height="508" alt="Margin notes beside an answer, collected in a notes column with their highlighted words." loading="lazy" />
+            </div>
+          </div>
+
+          <div class="feature">
+            <div class="text reveal">
+              <p class="kicker">Read</p>
+              <h3>A long session, <em>read like a book</em></h3>
+              <p>A good learning session deserves better than an endless scroll. Digressly remembers how far you read every answer and takes you to the next one you haven't.</p>
+              <ul>
+                <li>Reading progress per answer, and "Next unread"</li>
+                <li>Named bookmarks, right where you left them</li>
+                <li>Contents for the whole tree (written with your own OpenAI API key)</li>
+              </ul>
+            </div>
+            <div class="window reveal">
+              <div class="bar"><i></i><i></i><i></i><span>Contents</span></div>
+              <img src="img/contents.webp" width="640" height="508" alt="The contents of a conversation tree: what each step teaches, bookmarks, and which answers are finished." loading="lazy" />
+            </div>
+          </div>
+
+          <div class="minis">
+            <div class="mini reveal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+              <h3>Search the tree</h3>
+              <p>Find any question or answer in a session, however deep it is.</p>
+            </div>
+            <div class="mini reveal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 14.6 8.6 20.5 9.3 16.2 13.4 17.3 19.3 12 16.4 6.7 19.3 7.8 13.4 3.5 9.3 9.4 8.6Z" /></svg>
+              <h3>Stars and takeaways</h3>
+              <p>Star the answers that matter and keep a one-line takeaway for each.</p>
+            </div>
+            <div class="mini reveal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8" /><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9" /></svg>
+              <h3>Mark as finished</h3>
+              <p>See at a glance how much of a tree you have worked through.</p>
+            </div>
+            <div class="mini reveal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" /></svg>
+              <h3>Light and dark</h3>
+              <p>Easy on the eyes for long sessions, day or night.</p>
+            </div>
+            <div class="mini reveal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M15 4v16" /></svg>
+              <h3>Beside ChatGPT</h3>
+              <p>Keep the tree open in Chrome's side panel while you chat, or open the full app.</p>
+            </div>
+            <div class="mini reveal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19a4.5 4.5 0 1 0-1.4-8.8A6 6 0 0 0 4.5 12 3.5 3.5 0 0 0 6 19Z" /></svg>
+              <h3>Same notes everywhere</h3>
+              <p>Optional sync keeps your notes the same on all your computers.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Privacy -->
+      <section class="section privacy" id="privacy">
+        <div class="wrap">
+          <div class="reveal">
+            <p class="kicker">Private by design</p>
+            <h2>Your notes are <em>yours</em></h2>
+            <p class="sub">Digressly has no servers. Your conversations and notes never pass through us. <a href="privacy/">Read the privacy policy</a>.</p>
+          </div>
+          <div class="facts">
+            <div class="fact reveal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg>
+              <div><strong>Stored in your browser</strong><span>Notes, marks and reading progress live on your computer.</span></div>
+            </div>
+            <div class="fact reveal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19a4.5 4.5 0 1 0-1.4-8.8A6 6 0 0 0 4.5 12 3.5 3.5 0 0 0 6 19Z" /></svg>
+              <div><strong>Sync through your own Google Drive</strong><span>Only if you turn it on, in a hidden folder that only Digressly can open.</span></div>
+            </div>
+            <div class="fact reveal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6Z" /><path d="m9 12 2 2 4-4" /></svg>
+              <div><strong>No accounts, no analytics</strong><span>Nothing to sign up for, and nothing about you is tracked.</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- The waitlist -->
+      <section class="invite" id="waitlist">
+        <div class="wrap">
+          <div class="card reveal">
+            <img class="mark" src="logo.svg" alt="" />
+            <p class="kicker" style="color: #b9beff">Private beta</p>
+            <h2>By invitation, <em>for now</em></h2>
+            <p>
+              We're opening it to a small group of curious people first. Join the waitlist, and we'll send
+              you a private link to install Digressly from the Chrome Web Store.
+            </p>
+            <form class="waitlist" novalidate>
+              <label class="sr-only" for="card-email">Email address</label>
+              <input id="card-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+              <button class="btn btn-primary" type="submit">Join the waitlist</button>
+              <label class="sr-only" for="card-note">What would you learn with it? (optional)</label>
+              <input id="card-note" class="note-field" name="note" type="text" maxlength="300" placeholder="What would you learn? (optional)" />
+              <input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+              <p class="msg" aria-live="polite">Only invites and news about Digressly. Leave whenever you like.</p>
+            </form>
+            <p class="after">Questions? <button class="copy" type="button" data-copy="contact@digressly.com">contact@digressly.com</button></p>
+            <p class="fine">Needs Chrome on a computer and a ChatGPT account.</p>
+          </div>
+        </div>
+      </section>
     </main>
+
     <footer>
-      <nav>
-        <a href="/privacy/">Privacy policy</a>
-        <a href="mailto:contact@digressly.com">contact@digressly.com</a>
-      </nav>
-      Digressly is not affiliated with or endorsed by OpenAI. ChatGPT is a trademark of OpenAI.
+      <div class="wrap">
+        <div class="top">
+          <a class="lockup" href="./"><img src="logo.svg" alt="" width="24" height="24" />Digressly</a>
+          <span class="motto">Digress freely. Never lose the thread.</span>
+          <nav>
+            <a href="privacy/">Privacy</a>
+            <a href="mailto:contact@digressly.com">Contact</a>
+          </nav>
+        </div>
+        <div>© 2026 Digressly. Not affiliated with or endorsed by OpenAI. ChatGPT is a trademark of OpenAI.</div>
+      </div>
     </footer>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script src="site.js" defer></script>
   </body>
 </html>

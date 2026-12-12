@@ -5,15 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Privacy policy · Digressly</title>
     <meta name="description" content="How the Digressly browser extension handles your data: stored in your browser, optional sync through your own Google Drive, no servers, no analytics." />
-    <link rel="icon" href="/logo.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="/style.css" />
+    <link rel="icon" href="../logo.svg" type="image/svg+xml" />
+    <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+    <meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0c0d11" media="(prefers-color-scheme: dark)" />
+    <link rel="stylesheet" href="../style.css" />
   </head>
   <body>
+    <header class="nav">
+      <div class="wrap">
+        <a class="lockup" href="../" aria-label="Digressly, home"><img src="../logo.svg" alt="" width="30" height="30" />Digressly</a>
+        <nav>
+          <a href="../#how">How it works</a>
+          <a href="../#features">Features</a>
+          <a class="btn btn-primary btn-sm" href="../#waitlist">Join the waitlist</a>
+        </nav>
+      </div>
+    </header>
     <main class="policy">
-      <header class="brand">
-        <img src="/logo.svg" alt="" width="32" height="32" />
-        <a href="/">Digressly</a>
-      </header>
 
       <h1>Privacy policy</h1>
       <p class="meta">Effective December 12, 2026</p>
@@ -114,6 +124,20 @@
         including the Limited Use requirements.
       </p>
 
+      <h2>The website and the waitlist</h2>
+      <p>
+        digressly.com sets no cookies, runs no analytics and loads nothing from other sites. It is hosted
+        on GitHub Pages, whose servers keep standard access logs under GitHub's privacy statement.
+      </p>
+      <p>
+        If you join the waitlist, we keep the email address you enter and, if you write it, what you would
+        like to learn with Digressly, along with the website that sent you to us (such as linkedin.com).
+        They are kept in a spreadsheet in Google Sheets that only the developer can open. We use them
+        only to send you an invitation to the beta and occasional news about Digressly. We never share or
+        sell them, and we delete them whenever you ask at
+        <a href="mailto:contact@digressly.com">contact@digressly.com</a>.
+      </p>
+
       <h2>Children</h2>
       <p>Digressly is not directed at children under 13 and does not knowingly handle their data.</p>
 
@@ -126,11 +150,17 @@
       <p>Questions about privacy: <a href="mailto:contact@digressly.com">contact@digressly.com</a>.</p>
     </main>
     <footer>
-      <nav>
-        <a href="/">Home</a>
-        <a href="mailto:contact@digressly.com">contact@digressly.com</a>
-      </nav>
-      Digressly is not affiliated with or endorsed by OpenAI. ChatGPT is a trademark of OpenAI.
+      <div class="wrap">
+        <div class="top">
+          <a class="lockup" href="../"><img src="../logo.svg" alt="" width="24" height="24" />Digressly</a>
+          <span class="motto">Digress freely. Never lose the thread.</span>
+          <nav>
+            <a href="../">Home</a>
+            <a href="mailto:contact@digressly.com">Contact</a>
+          </nav>
+        </div>
+        <div>© 2026 Digressly. Not affiliated with or endorsed by OpenAI. ChatGPT is a trademark of OpenAI.</div>
+      </div>
     </footer>
   </body>
 </html>
