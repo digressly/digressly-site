@@ -106,7 +106,7 @@
           <div class="frame reveal">
             <div class="window">
               <div class="bar"><i></i><i></i><i></i><span>Digressly</span></div>
-              <video class="demo" autoplay muted loop playsinline preload="metadata" poster="img/demo-poster.webp" width="1920" height="1200" aria-label="Digressly in use: a sentence is selected and asked about in a branch, the answer streams in, a margin note is added, and the tree is shown as an outline, a map and contents.">
+              <video class="demo" autoplay muted loop playsinline preload="metadata" poster="img/demo-poster.webp" width="1920" height="1200" aria-label="Digressly in use: the whole conversation as a map, two steps opened and read right in the map, then a sentence asked about in a branch while the answer streams in, a margin note, the new branch in the map, and the contents.">
                 <source src="img/demo.mp4" type="video/mp4" />
               </video>
             </div>
@@ -124,6 +124,19 @@
             it: scroll up and you lose your place, start a new chat and you lose the context. So you stop
             asking. Digressly lets curiosity branch, and keeps every branch where you can find it.
           </p>
+        </div>
+      </section>
+
+      <!-- The map: one session, every branch (scripts/make-store-shots.mjs) -->
+      <section class="mapshow" aria-label="One ChatGPT session as a map">
+        <div class="wrap">
+          <div class="frame reveal">
+            <div class="window">
+              <div class="bar"><i></i><i></i><i></i><span>Eigenvalues, step by step · 23 steps</span></div>
+              <img src="img/map-tree.webp" width="1600" height="888" loading="lazy" alt="A whole ChatGPT learning session as a map: the main line of questions runs straight down, from what an eigenvalue is to diagonalization, the spectral theorem, SVD and PCA, and every tangent branches off to the side, some two levels deep." />
+            </div>
+            <p class="caption">One ChatGPT session, every branch in view. Click any step to read it right in the map.</p>
+          </div>
         </div>
       </section>
 

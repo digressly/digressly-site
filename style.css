@@ -911,7 +911,19 @@ code {
   color: rgba(242, 243, 255, 0.6);
 }
 
+/* ---- the whole tree, after the statement ---- */
+.mapshow {
+  padding: 12px 0 10px;
+}
+.mapshow .window img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--bg-2);
+}
+
 /* ---- the demo video ---- */
+.mapshow .caption,
 .showcase .caption {
   margin: 14px 0 0;
   text-align: center;
