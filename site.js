@@ -4,7 +4,7 @@
 // The waitlist: a Google Apps Script web app that adds each address to a
 // Google Sheet (docs/waitlist.md has its code and how to deploy it). Until it
 // is set, joining opens an email to contact@digressly.com instead.
-const WAITLIST_URL = '';
+const WAITLIST_URL = 'https://script.google.com/macros/s/AKfycbytp9vq81q9a8PCuO_-1kLfecJUpXMsW81oczd5RgNGZ1iv2Rqv6FlaVJKlucGRJgKY/exec';
 const CONTACT = 'contact@digressly.com';
 
 const toast = document.querySelector('.toast');
