@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+  <title>Digressly</title>
+  <style>
+    .line { stroke: #2f6f4f; }
+    .dot { fill: #2f6f4f; stroke: #2f6f4f; }
+    @media (prefers-color-scheme: dark) {
+      .line { stroke: #7cc49a; }
+      .dot { fill: #7cc49a; stroke: #7cc49a; }
+    }
+  </style>
+  <path class="line" d="M8 28V4" />
+  <path class="line" d="M8 18c0-5 4-7 8-7h3" />
+  <path class="line" d="M8 24c0-3 3-4 6-4h10" />
+  <circle class="dot" cx="22" cy="11" r="3" />
+  <circle class="dot" cx="27" cy="20" r="2.4" />
+  <circle class="dot" cx="8" cy="4" r="2.4" />
+</svg>

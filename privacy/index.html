@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy policy · Digressly</title>
+    <meta name="description" content="How the Digressly browser extension handles your data: stored in your browser, optional sync through your own Google Drive, no servers, no analytics." />
+    <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="policy">
+      <header class="brand">
+        <img src="/logo.svg" alt="" width="32" height="32" />
+        <a href="/">Digressly</a>
+      </header>
+
+      <h1>Privacy policy</h1>
+      <p class="meta">Effective December 12, 2026</p>
+
+      <p>
+        Digressly is a browser extension that shows your ChatGPT conversations as a tree and lets you
+        keep notes on them. It is made by an independent developer. This page explains what data the
+        extension handles, where that data is kept, and what control you have over it.
+      </p>
+      <p>
+        <strong>In short:</strong> your data stays in your browser. Digressly has no servers, no
+        accounts and no analytics, and the developer never receives your conversations or your notes.
+        If you turn on sync, your notes are also kept in a hidden folder of your own Google Drive that
+        only the extension can open.
+      </p>
+
+      <h2>What the extension handles</h2>
+      <ul>
+        <li>
+          <strong>Your ChatGPT conversations.</strong> On chatgpt.com, Digressly reads your
+          conversations, your list of chats and your projects through ChatGPT's website, with your own
+          signed-in session, so it can draw them as a tree. When you ask a question, branch, rename or
+          delete a chat in Digressly, it does so through the ChatGPT page, as you would.
+        </li>
+        <li>
+          <strong>Files in your chats.</strong> Digressly keeps a copy of files you attach and of files
+          referenced in your chats, because ChatGPT's own copies can expire.
+        </li>
+        <li>
+          <strong>What you create in Digressly.</strong> Notes, highlights and other marks, bookmarks,
+          reading progress, step titles, stars and review status, contents headings and branch
+          summaries, and your settings.
+        </li>
+      </ul>
+
+      <h2>Where it is kept</h2>
+      <p>
+        All of this is stored on your computer, in your browser's storage for the extension. It is not
+        sent to the developer or to anyone else, except as described in the two optional features
+        below. Uninstalling the extension deletes this local data.
+      </p>
+
+      <h2>Optional: sync through your Google Drive</h2>
+      <p>
+        If you choose "Sync notes with Google Drive", Digressly asks Google for one permission,
+        <code>drive.appdata</code>, which lets it create and update its own file in a hidden
+        application folder of your Google Drive. It cannot see, open or change any other file in your
+        Drive, and it does not read your name, email address or other Google account data.
+      </p>
+      <ul>
+        <li>
+          <strong>What is stored there:</strong> your notes and marks (including the short passages of
+          answers your marks are attached to), bookmarks, reading progress, step titles, stars and
+          status, contents headings and branch summaries, the branch links you made, and records of what
+          you deleted, so that a deletion reaches your other computers too.
+        </li>
+        <li>
+          <strong>What is not:</strong> your conversations themselves and your files. Each computer
+          loads your chats from ChatGPT when you open them.
+        </li>
+        <li>
+          <strong>Why:</strong> only to keep your Digressly data the same on every computer where you
+          turn sync on. The file is read and written by the extension in your browser; it is never sent
+          to the developer, and the developer cannot access your Drive.
+        </li>
+        <li>
+          <strong>Stopping and deleting:</strong> turn sync off in Digressly's More menu. To remove the
+          access, visit
+          <a href="https://myaccount.google.com/permissions">your Google Account's third-party access</a>.
+          To delete the file, open Google Drive → Settings → Manage apps → Digressly → Options → Delete
+          hidden app data.
+        </li>
+      </ul>
+      <p>
+        Digressly's use and transfer to any other app of information received from Google APIs will
+        adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+        including the Limited Use requirements.
+      </p>
+
+      <h2>Optional: automatic contents with your own OpenAI key</h2>
+      <p>
+        If you enter your own OpenAI API key, Digressly sends the text of the questions and answers in a
+        tree from your browser to OpenAI's API to write its contents headings and summaries. Your key is
+        stored only in your browser. OpenAI's API terms and privacy policy apply to that request. Without
+        a key, nothing is sent.
+      </p>
+
+      <h2>What Digressly does not do</h2>
+      <ul>
+        <li>It has no servers of its own, and no analytics, tracking or advertising.</li>
+        <li>It does not sell, rent or share your data, and does not use it for any purpose other than the features described here.</li>
+        <li>It does not use your data to train AI models, and does not let anyone else do so.</li>
+      </ul>
+      <p>
+        The use of information received through the Chrome Web Store complies with the
+        <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store User Data Policy</a>,
+        including the Limited Use requirements.
+      </p>
+
+      <h2>Children</h2>
+      <p>Digressly is not directed at children under 13 and does not knowingly handle their data.</p>
+
+      <h2>Changes</h2>
+      <p>
+        If this policy changes, the new version will be posted on this page with a new effective date.
+      </p>
+
+      <h2>Contact</h2>
+      <p>Questions about privacy: <a href="mailto:contact@digressly.com">contact@digressly.com</a>.</p>
+    </main>
+    <footer>
+      <nav>
+        <a href="/">Home</a>
+        <a href="mailto:contact@digressly.com">contact@digressly.com</a>
+      </nav>
+      Digressly is not affiliated with or endorsed by OpenAI. ChatGPT is a trademark of OpenAI.
+    </footer>
+  </body>
+</html>
